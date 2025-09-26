@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "electronics-1",
+      "description": "A modern smartphone with a large, vibrant display.",
+      "imageUrl": "https://images.unsplash.com/photo-1480694313141-fce5e697ee25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzbWFydHBob25lfGVufDB8fHx8MTc1ODgxOTM5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone"
+    },
+    {
+      "id": "electronics-2",
+      "description": "Wireless over-ear headphones with noise-cancelling technology.",
+      "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWFkcGhvbmVzfGVufDB8fHx8MTc1ODc4OTc4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones"
+    },
+    {
+      "id": "electronics-3",
+      "description": "A slim and powerful laptop for work and play.",
+      "imageUrl": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsYXB0b3B8ZW58MHx8fHwxNzU4ODE1MTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop"
+    },
+    {
+      "id": "electronics-4",
+      "description": "A smartwatch with fitness tracking and notifications.",
+      "imageUrl": "https://images.unsplash.com/photo-1632794716789-42d9995fb5b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzbWFydHdhdGNofGVufDB8fHx8MTc1ODgwOTE0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "apparel-1",
+      "description": "A classic cotton t-shirt available in multiple colors.",
+      "imageUrl": "https://images.unsplash.com/photo-1516177609387-9bad55a45194?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0LXNoaXJ0fGVufDB8fHx8MTc1ODgwNzk1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "t-shirt"
+    },
+    {
+      "id": "apparel-2",
+      "description": "Comfortable denim jeans with a modern fit.",
+      "imageUrl": "https://images.unsplash.com/photo-1602293589930-45aad59ba3ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxqZWFuc3xlbnwwfHx8fDE3NTg4NTA5MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jeans"
+    },
+    {
+      "id": "apparel-3",
+      "description": "A pair of stylish sneakers for everyday wear.",
+      "imageUrl": "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzbmVha2Vyc3xlbnwwfHx8fDE3NTg4MjQyMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneakers"
+    },
+    {
+      "id": "apparel-4",
+      "description": "A warm and cozy hoodie for chilly days.",
+      "imageUrl": "https://images.unsplash.com/photo-1685354218016-3899c9ef79ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxob29kaWV8ZW58MHx8fHwxNzU4ODIyNjU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hoodie"
+    },
+    {
+      "id": "books-1",
+      "description": "A thrilling science fiction novel about space exploration.",
+      "imageUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxib29rJTIwY292ZXJ8ZW58MHx8fHwxNzU4ODcyOTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "books-2",
+      "description": "A comprehensive cookbook with recipes from around the world.",
+      "imageUrl": "https://images.unsplash.com/photo-1546552580-9427ccb15af4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29va2Jvb2t8ZW58MHx8fHwxNzU4ODMyMjQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cookbook"
+    },
+    {
+      "id": "books-3",
+      "description": "A gripping mystery that will keep you on the edge of your seat.",
+      "imageUrl": "https://images.unsplash.com/photo-1628024611852-c16492d6dca0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxteXN0ZXJ5JTIwYm9va3xlbnwwfHx8fDE3NTg4NzgyNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mystery book"
+    },
+    {
+      "id": "books-4",
+      "description": "An inspiring biography of a historical figure.",
+      "imageUrl": "https://images.unsplash.com/photo-1656266724419-333cd2502487?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmlvZ3JhcGh5JTIwYm9va3xlbnwwfHx8fDE3NTg3OTI1NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "biography book"
+    }
+  ]
 }
